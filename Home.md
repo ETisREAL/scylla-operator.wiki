@@ -13,3 +13,8 @@ func NewController(
 	scyllaClient scyllav1alpha1client.ScyllaV1alpha1Interface,
 	scyllaOperatorConfigInformer scyllav1alpha1informers.ScyllaOperatorConfigInformer,
 ) (*Controller, error) {
+
+
+# Operator 
+pkg\cmd\operator\operator.go
+run()
