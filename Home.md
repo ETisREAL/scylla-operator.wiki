@@ -21,3 +21,6 @@ run()
 
 # sidecar
 pkg/sidecar/probes.go
+
+## Statistics
+nodetool proxyhistograms
