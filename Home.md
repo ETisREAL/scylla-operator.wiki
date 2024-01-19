@@ -24,3 +24,5 @@ pkg/sidecar/probes.go
 
 ## Statistics
 nodetool proxyhistograms
+
+func NewScyllaClientForLocalhost() (*scyllaclient.Client, error) {
