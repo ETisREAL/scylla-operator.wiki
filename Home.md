@@ -18,3 +18,6 @@ func NewController(
 # Operator 
 pkg\cmd\operator\operator.go
 run()
+
+# sidecar
+pkg/sidecar/probes.go
